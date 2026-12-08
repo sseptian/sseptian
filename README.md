@@ -56,9 +56,14 @@ I focus on bridging business needs and technology through **Data & Business Inte
 
 ### 📊 GitHub Stats
 
-![Septian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sseptian&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sseptian&layout=compact&theme=tokyonight)
-
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sseptian&theme=tokyonight" alt="Profile Details" width="100%" />
+  <br /><br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sseptian&theme=tokyonight" alt="Repos per Language" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sseptian&theme=tokyonight" alt="Most Commit Language" width="48%" />
+  <br /><br />
+  <img src="https://streak-stats.demolab.com?user=sseptian&theme=tokyonight" alt="GitHub Streak" width="60%" />
+</div>
 ---
 
 ### 📫 Connect with Me
